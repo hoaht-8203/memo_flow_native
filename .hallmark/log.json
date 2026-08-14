@@ -1,0 +1,34 @@
+[
+  {
+    "date": "2026-08-14",
+    "phase": "Phase 0 Foundation",
+    "genre": "playful-editorial",
+    "palette": "warm-editorial",
+    "canvas": "#FBF9F5",
+    "accent": "#E25C38",
+    "typography": "System (SF Pro + Hiragino Sans)",
+    "primitives": [
+      "Screen",
+      "Text",
+      "TactilePressable",
+      "Button",
+      "IconButton",
+      "Badge",
+      "Progress",
+      "Divider"
+    ],
+    "compositions": [
+      "Specimen A (Today's prompt)",
+      "Specimen B (Flashcard moment)",
+      "Specimen C (Session completion)"
+    ],
+    "rubricAudit": {
+      "philosophy": 5,
+      "hierarchy": 5,
+      "execution": 5,
+      "specificity": 5,
+      "restraint": 5,
+      "variety": 4
+    }
+  }
+]
